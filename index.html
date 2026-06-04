@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚽ Fixture Mundial 2026 — Calendario para tu celular | $1 / S/3</title>
+<meta name="description" content="104 partidos del Mundial 2026 directo en tu calendario. iPhone, Android, Outlook. Horario exacto para tu país. Solo S/3 o US$1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --v:#00c853;--vd:#00952e;--vdd:#006b1f;
+  --d:#ffd600;--dd:#c9a800;
+  --n:#080c08;--g1:#111611;--g2:#1a211a;--g3:#232b23;
+  --b:#f0f4f0;--s:#8fa08f;
+  --r:#e53935;
+  --az:#1877f2;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--n);color:var(--b);font-family:'Barlow',sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}
+
+/* ── TICKER ── */
+.ticker{background:var(--vdd);overflow:hidden;white-space:nowrap;padding:.4rem 0;border-bottom:1px solid #0a1a0a}
+.ticker-i{display:inline-block;animation:tick 45s linear infinite;font-size:.8rem;font-weight:700;letter-spacing:.06em;color:rgba(255,255,255,.85)}
+.ticker-i span{margin:0 2rem}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem 1.5rem 3rem;position:relative;overflow:hidden;
+  background:radial-gradient(ellipse 90% 70% at 50% -10%,#003810 0%,var(--n) 65%)}
+.hero::after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2300c853' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
+.ball-bg{position:absolute;font-size:280px;opacity:.03;top:50%;left:50%;transform:translate(-50%,-50%);animation:spin 40s linear infinite;pointer-events:none;user-select:none;z-index:0}
+@keyframes spin{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+.hero>*{position:relative;z-index:1}
+.hero-badge{display:inline-block;background:linear-gradient(90deg,var(--vd),var(--v));color:#fff;font-family:'Barlow Condensed',sans-serif;font-size:.8rem;letter-spacing:.15em;padding:.3rem 1.1rem;border-radius:2px;margin-bottom:1.5rem;text-transform:uppercase;animation:up .6s ease both}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(3.5rem,10vw,7.5rem);line-height:.92;letter-spacing:.02em;margin-bottom:.6rem;animation:up .7s .1s ease both}
+.hero h1 em{color:var(--d);font-style:normal;display:block}
+.hero-sub{font-size:clamp(1rem,2.5vw,1.25rem);color:var(--s);max-width:520px;margin:.8rem auto 2rem;animation:up .7s .2s ease both}
+.hero-sub strong{color:var(--b)}
+.price-wrap{display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;margin-bottom:2rem;animation:up .7s .3s ease both}
+.price-card{background:var(--d);color:var(--n);border-radius:6px;padding:.5rem 1.4rem;text-align:center;box-shadow:0 0 50px rgba(255,214,0,.25)}
+.price-card .big{font-family:'Bebas Neue',sans-serif;font-size:3.2rem;line-height:1;display:block}
+.price-card .sub{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;opacity:.7}
+.price-sep{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:var(--s)}
+.hero-note{font-size:.8rem;color:var(--s);animation:up .7s .5s ease both}
+.hero-note strong{color:var(--b)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── ZONA SELECTOR ── */
+.zona-wrap{display:flex;flex-direction:column;gap:.75rem;align-items:center;width:100%;max-width:380px;margin:0 auto 1.8rem;animation:up .7s .4s ease both}
+.btn-zona{display:flex;align-items:center;gap:.7rem;width:100%;background:var(--g2);border:1px solid #2a3a2a;color:var(--b);font-family:'Barlow',sans-serif;font-weight:700;font-size:.95rem;padding:.85rem 1.4rem;border-radius:8px;cursor:pointer;text-decoration:none;transition:all .2s;justify-content:flex-start}
+.btn-zona:hover{background:var(--vdd);border-color:var(--v);transform:translateY(-2px);box-shadow:0 4px 20px rgba(0,200,83,.15)}
+.btn-zona .flag{font-size:1.4rem;flex-shrink:0}
+.btn-zona .info{display:flex;flex-direction:column;text-align:left}
+.btn-zona .info small{font-size:.72rem;font-weight:400;color:var(--s);margin-top:.05rem}
+
+/* ── SECCIONES ── */
+.sec{padding:5rem 1.5rem;max-width:1000px;margin:0 auto}
+.sec-label{font-family:'Barlow Condensed',sans-serif;font-size:.8rem;letter-spacing:.2em;color:var(--v);text-transform:uppercase;margin-bottom:.4rem}
+.sec h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,5vw,3.5rem);line-height:1;margin-bottom:2.5rem}
+
+/* ── PASOS ── */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem}
+.step{background:var(--g1);border:1px solid #1e2a1e;border-radius:10px;padding:1.75rem 1.4rem;transition:border-color .2s}
+.step:hover{border-color:var(--v)}
+.step-n{font-family:'Bebas Neue',sans-serif;font-size:3rem;color:#1e2a1e;line-height:1;margin-bottom:.4rem}
+.step-ic{font-size:2rem;display:block;margin-bottom:.6rem}
+.step h3{font-weight:700;font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.88rem;color:var(--s)}
+
+/* ── INCLUYE ── */
+.incluye{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-bottom:3rem}
+.inc{background:var(--g1);border:1px solid #1e2a1e;border-radius:8px;padding:1.4rem 1.1rem;text-align:center}
+.inc .ic{font-size:2rem;display:block;margin-bottom:.5rem}
+.inc strong{display:block;font-size:.95rem;color:var(--b);margin-bottom:.2rem}
+.inc span{font-size:.8rem;color:var(--s)}
+
+/* ── PREVIEW ── */
+.preview{background:var(--g1);border:1px solid #1e2a1e;border-radius:10px;overflow:hidden;margin-bottom:3rem}
+.preview-hd{background:var(--vdd);padding:.65rem 1.2rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center;gap:.5rem}
+.mrow{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.2rem;border-bottom:1px solid #1a241a;font-size:.9rem;flex-wrap:wrap;gap:.4rem;transition:background .15s}
+.mrow:last-child{border-bottom:none}
+.mrow:hover{background:rgba(255,255,255,.02)}
+.mteams{display:flex;align-items:center;gap:.5rem;font-weight:600}
+.mvs{font-size:.72rem;color:var(--s);font-weight:400}
+.mmeta{font-size:.78rem;color:var(--s);text-align:right}
+.mtime{background:var(--n);color:var(--v);font-weight:700;font-size:.8rem;padding:.18rem .5rem;border-radius:3px;white-space:nowrap}
+.mtime.final{background:var(--d);color:var(--n)}
+
+/* ── TABLA HORARIOS ── */
+.ztable{width:100%;border-collapse:collapse;font-size:.88rem;margin-bottom:3rem}
+.ztable th{background:var(--g2);font-weight:700;font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--v);padding:.7rem .9rem;text-align:left;border-bottom:1px solid #2a3a2a}
+.ztable td{padding:.8rem .9rem;border-bottom:1px solid #141e14;color:var(--b)}
+.ztable tr:last-child td{border-bottom:none}
+.ztable tr:hover td{background:rgba(255,255,255,.02)}
+
+/* ── MÚSICA ── */
+.musica-wrap{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem}
+.btn-music{display:inline-flex;align-items:center;gap:.6rem;padding:.8rem 1.4rem;border-radius:8px;font-weight:700;font-size:.9rem;text-decoration:none;transition:all .2s}
+.btn-spotify{background:#1db954;color:#000}
+.btn-spotify:hover{background:#1ed760;transform:translateY(-2px)}
+.btn-ytmusic{background:#ff0000;color:#fff}
+.btn-ytmusic:hover{background:#ff3333;transform:translateY(-2px)}
+
+/* ── PAGO SECTION ── */
+.pago-sec{background:linear-gradient(135deg,#021c06 0%,#010e03 100%);border:1px solid #0d2e0d;border-radius:16px;padding:3.5rem 2rem;text-align:center;max-width:1000px;margin:0 auto 5rem;position:relative;overflow:hidden}
+.pago-sec::before{content:'🏆';position:absolute;font-size:220px;opacity:.03;right:-1rem;bottom:-3rem;pointer-events:none}
+.pago-sec .sec-label{justify-content:center;display:flex}
+.pago-sec h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,5vw,3rem);margin-bottom:.5rem}
+.pago-sec>p{color:var(--s);max-width:480px;margin:0 auto 2rem;font-size:.95rem}
+.prices-big{display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;margin-bottom:.5rem}
+.pbig{font-family:'Bebas Neue',sans-serif;color:var(--d);line-height:1}
+.pbig.sol{font-size:4.5rem}
+.pbig.usd{font-size:3.2rem;color:#a0e0a0}
+.psep{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--s)}
+.price-note{font-size:.78rem;color:var(--s);margin-bottom:2.5rem;display:block}
+
+/* TABS PAGO */
+.pay-tabs{display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.ptab{background:var(--g2);border:1px solid #1e2a1e;color:var(--s);font-weight:700;font-size:.82rem;padding:.5rem 1.1rem;border-radius:20px;cursor:pointer;transition:all .2s;white-space:nowrap}
+.ptab.active,.ptab:hover{background:var(--v);color:var(--n);border-color:var(--v)}
+.pay-panel{display:none;max-width:480px;margin:0 auto}
+.pay-panel.active{display:block}
+
+/* Panel Yape/Plin */
+.yape-box{background:rgba(0,0,0,.3);border:1px solid #0d2e0d;border-radius:12px;padding:1.5rem;text-align:left;margin-bottom:1rem}
+.yape-box h4{font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;color:var(--v);margin-bottom:1rem}
+.pay-step{display:flex;gap:.7rem;margin-bottom:.8rem;font-size:.88rem;align-items:flex-start}
+.pay-step .pn{background:var(--v);color:var(--n);font-weight:700;font-size:.72rem;min-width:1.35rem;height:1.35rem;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:.1rem}
+.pay-step p{color:var(--s);margin:0}
+.pay-step p strong{color:var(--b)}
+.num-display{background:var(--n);border:1px solid var(--v);border-radius:6px;padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;margin-bottom:.5rem}
+.num-display span{font-family:monospace;font-size:1.1rem;font-weight:700;letter-spacing:.05em;color:var(--v)}
+.copy-btn{background:none;border:1px solid var(--v);color:var(--v);font-size:.72rem;padding:.25rem .6rem;border-radius:4px;cursor:pointer;transition:all .2s}
+.copy-btn:hover{background:var(--v);color:var(--n)}
+.app-btns{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1rem}
+.btn-app{display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.2rem;border-radius:8px;font-weight:700;font-size:.88rem;text-decoration:none;transition:all .2s;cursor:pointer;border:none}
+.btn-yape{background:#7b2d8b;color:#fff}
+.btn-yape:hover{background:#962fa8;transform:translateY(-2px)}
+.btn-plin{background:#003087;color:#fff}
+.btn-plin:hover{background:#0041b8;transform:translateY(-2px)}
+
+/* Panel PayPal */
+.paypal-box{background:rgba(0,0,0,.3);border:1px solid #0d2e0d;border-radius:12px;padding:1.5rem;margin-bottom:1rem}
+.paypal-box h4{font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;color:#00b0f4;margin-bottom:1.2rem}
+.zona-pay-btns{display:flex;flex-direction:column;gap:.75rem}
+.btn-paypal{display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.3rem;border-radius:8px;font-weight:700;font-size:.92rem;text-decoration:none;transition:all .2s;cursor:pointer;border:none;background:#ffc439;color:#003087;width:100%}
+.btn-paypal:hover{background:#ffcd55;transform:translateY(-2px);box-shadow:0 4px 20px rgba(255,196,57,.25)}
+.btn-paypal .pp-flag{font-size:1.2rem}
+.btn-paypal .pp-right{display:flex;align-items:center;gap:.5rem}
+.pp-logo{background:#003087;color:#fff;font-size:.7rem;font-weight:900;padding:.15rem .4rem;border-radius:3px;letter-spacing:.05em}
+
+/* Zona botones compra en hero */
+.buy-zona-btns{display:flex;flex-direction:column;gap:.75rem;width:100%;max-width:380px;margin:0 auto 1.5rem}
+
+/* ── FAQ ── */
+.faq{list-style:none}
+.faq-item{border-bottom:1px solid #1e2a1e}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:1rem 0;font-family:'Barlow',sans-serif;font-weight:700;font-size:.98rem;color:var(--b);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:color .2s}
+.faq-q:hover{color:var(--v)}
+.faq-arr{font-size:.65rem;color:var(--v);transition:transform .25s;flex-shrink:0}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;font-size:.88rem;color:var(--s);line-height:1.75}
+.faq-a.open{max-height:300px;padding-bottom:1rem}
+.faq-item.open .faq-arr{transform:rotate(180deg)}
+
+/* ── MODAL ── */
+.modal-ov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:999;align-items:center;justify-content:center;padding:1rem}
+.modal-ov.on{display:flex}
+.modal{background:var(--g1);border:1px solid #2a3a2a;border-radius:14px;padding:2rem 1.8rem;max-width:440px;width:100%;position:relative;animation:up .3s ease}
+.modal-x{position:absolute;top:1rem;right:1rem;background:none;border:none;color:var(--s);font-size:1.2rem;cursor:pointer;transition:color .2s}
+.modal-x:hover{color:var(--b)}
+.modal h3{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;margin-bottom:.3rem}
+.modal .m-zona{display:inline-block;background:var(--vdd);color:var(--v);font-size:.75rem;font-weight:700;padding:.15rem .65rem;border-radius:3px;margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:.08em}
+.modal-tabs{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.mtab{background:var(--g2);border:1px solid #2a3a2a;color:var(--s);font-size:.8rem;font-weight:700;padding:.4rem .9rem;border-radius:20px;cursor:pointer;transition:all .2s}
+.mtab.active{background:var(--v);color:var(--n);border-color:var(--v)}
+.mpanel{display:none}
+.mpanel.active{display:block}
+.modal .btn-wa{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;background:#25D366;color:#000;font-weight:700;font-size:.95rem;padding:.95rem;border-radius:8px;text-decoration:none;transition:all .2s;margin-top:1rem}
+.modal .btn-wa:hover{background:#2de070;transform:translateY(-2px)}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid #111a11;padding:2rem 1.5rem;text-align:center;font-size:.78rem;color:#445544}
+footer a{color:#445544;text-decoration:underline}
+
+/* ── RESPONSIVE ── */
+@media(max-width:600px){
+  .steps{grid-template-columns:1fr}
+  .incluye{grid-template-columns:1fr 1fr}
+  .ztable{font-size:.75rem}
+  .ztable th,.ztable td{padding:.55rem .6rem}
+  .pago-sec{padding:2rem 1.1rem}
+  .prices-big{gap:.8rem}
+  .pbig.sol{font-size:3.5rem}
+}
+</style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+<div class="ticker-i">
+  <span>⚽ 104 partidos</span><span>📅 Google Calendar &amp; Outlook</span><span>🇲🇽 México vs Sudáfrica — 11 jun</span><span>🇧🇷 Brasil vs Marruecos — 13 jun</span><span>🇦🇷 Argentina vs Argelia — 16 jun</span><span>🇵🇪🇨🇴 Lima/Bogotá</span><span>🇦🇷🇨🇱 Buenos Aires/Santiago</span><span>🇲🇽 Ciudad de México</span><span>🎵 Banda sonora oficial incluida</span><span>⭐ Final 19 jul — MetLife Stadium</span>
+  <span>⚽ 104 partidos</span><span>📅 Google Calendar &amp; Outlook</span><span>🇲🇽 México vs Sudáfrica — 11 jun</span><span>🇧🇷 Brasil vs Marruecos — 13 jun</span><span>🇦🇷 Argentina vs Argelia — 16 jun</span><span>🇵🇪🇨🇴 Lima/Bogotá</span><span>🇦🇷🇨🇱 Buenos Aires/Santiago</span><span>🇲🇽 Ciudad de México</span><span>🎵 Banda sonora oficial incluida</span><span>⭐ Final 19 jul — MetLife Stadium</span>
+</div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="ball-bg" aria-hidden="true">⚽</div>
+  <div class="hero-badge">FIFA World Cup 2026 · Canadá · México · USA · 11 jun – 19 jul</div>
+  <h1>El fixture completo<em>en tu calendario</em></h1>
+  <p class="hero-sub"><strong>104 partidos. Horario exacto para tu país.</strong><br>Google Calendar, Outlook, iPhone. Un clic y listo.</p>
+
+  <div class="price-wrap">
+    <div class="price-card">
+      <span class="big">S/ 3</span>
+      <span class="sub">soles · Perú</span>
+    </div>
+    <div class="price-sep">·</div>
+    <div class="price-card" style="background:#a0e0a0">
+      <span class="big">$1</span>
+      <span class="sub">dólar · internacional</span>
+    </div>
+  </div>
+
+  <p class="cta-label" style="font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--s);margin-bottom:.75rem">Elige tu zona horaria</p>
+  <div class="zona-wrap">
+    <button class="btn-zona" onclick="openModal('pe-co')">
+      <span class="flag">🇵🇪🇨🇴</span>
+      <span class="info">Perú / Colombia<small>Hora Lima · Bogotá (UTC-5)</small></span>
+    </button>
+    <button class="btn-zona" onclick="openModal('ar-ch')">
+      <span class="flag">🇦🇷🇨🇱</span>
+      <span class="info">Argentina / Chile<small>Hora Buenos Aires · Santiago (UTC-3)</small></span>
+    </button>
+    <button class="btn-zona" onclick="openModal('mx')">
+      <span class="flag">🇲🇽</span>
+      <span class="info">México<small>Hora Ciudad de México (UTC-6)</small></span>
+    </button>
+  </div>
+
+  <p class="hero-note">✅ <strong>Yape · Plin · PayPal · Tarjeta</strong> &nbsp;|&nbsp; 📲 Entrega inmediata por WhatsApp</p>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section class="sec">
+  <p class="sec-label">Así de simple</p>
+  <h2>3 pasos y listo</h2>
+  <div class="steps">
+    <div class="step"><div class="step-n">01</div><span class="step-ic">💳</span><h3>Paga</h3><p>S/3 por Yape o Plin en Perú. US$1 por PayPal o tarjeta desde cualquier país.</p></div>
+    <div class="step"><div class="step-n">02</div><span class="step-ic">📲</span><h3>Recibe</h3><p>Envías la captura de pago por WhatsApp. En menos de 5 minutos tienes el archivo.</p></div>
+    <div class="step"><div class="step-n">03</div><span class="step-ic">📅</span><h3>Activa</h3><p>Abre el archivo en tu celular. Se importa automáticamente en Google Calendar o Outlook.</p></div>
+  </div>
+</section>
+
+<!-- QUÉ INCLUYE -->
+<section class="sec" style="padding-top:0">
+  <p class="sec-label">Contenido</p>
+  <h2>Qué incluye cada archivo</h2>
+  <div class="incluye">
+    <div class="inc"><span class="ic">📅</span><strong>104 partidos</strong><span>Grupos, R32, cuartos, semis y final</span></div>
+    <div class="inc"><span class="ic">⏰</span><strong>Hora exacta</strong><span>Convertida a tu zona horaria</span></div>
+    <div class="inc"><span class="ic">🏟️</span><strong>Estadio y ciudad</strong><span>Venue completo en cada evento</span></div>
+    <div class="inc"><span class="ic">🔔</span><strong>Alarma 30 min antes</strong><span>Tu celular te avisa automáticamente</span></div>
+    <div class="inc"><span class="ic">🎵</span><strong>Música oficial</strong><span>Link a Spotify y YouTube Music</span></div>
+    <div class="inc"><span class="ic">📱</span><strong>Google Calendar + Outlook</strong><span>Compatible con todos los dispositivos</span></div>
+  </div>
+
+  <!-- PREVIEW -->
+  <div class="preview">
+    <div class="preview-hd">📅 Vista previa — como aparece en tu calendario</div>
+    <div class="mrow">
+      <div class="mteams">🇲🇽 México <span class="mvs"> vs </span> 🇿🇦 Sudáfrica</div>
+      <div style="display:flex;align-items:center;gap:.5rem"><span class="mtime">Jue 11 jun · 14:00</span><div class="mmeta">Estadio Azteca · Grupo A</div></div>
+    </div>
+    <div class="mrow">
+      <div class="mteams">🇧🇷 Brasil <span class="mvs"> vs </span> 🇲🇦 Marruecos</div>
+      <div style="display:flex;align-items:center;gap:.5rem"><span class="mtime">Sáb 13 jun · 18:00</span><div class="mmeta">MetLife Stadium · Grupo C</div></div>
+    </div>
+    <div class="mrow">
+      <div class="mteams">🇦🇷 Argentina <span class="mvs"> vs </span> 🇩🇿 Argelia</div>
+      <div style="display:flex;align-items:center;gap:.5rem"><span class="mtime">Mar 16 jun · 21:00</span><div class="mmeta">Arrowhead Stadium · Grupo J</div></div>
+    </div>
+    <div class="mrow">
+      <div class="mteams">🇨🇴 Colombia <span class="mvs"> vs </span> 🇵🇹 Portugal</div>
+      <div style="display:flex;align-items:center;gap:.5rem"><span class="mtime">Sáb 27 jun · 20:30</span><div class="mmeta">Hard Rock Stadium · Grupo K</div></div>
+    </div>
+    <div class="mrow">
+      <div class="mteams">🏆 Gran Final</div>
+      <div style="display:flex;align-items:center;gap:.5rem"><span class="mtime final">Dom 19 jul · 16:00</span><div class="mmeta">MetLife Stadium · Nueva York/NJ</div></div>
+    </div>
+  </div>
+
+  <!-- MÚSICA -->
+  <p class="sec-label">Bonus incluido</p>
+  <h2 style="font-size:1.9rem;margin-bottom:1rem">Banda sonora oficial</h2>
+  <p style="color:var(--s);margin-bottom:1.25rem;font-size:.93rem">Cada evento del calendario incluye el link a la playlist oficial del Mundial 2026.</p>
+  <div class="musica-wrap">
+    <a href="https://bit.ly/mundial2026-spotify" target="_blank" class="btn-music btn-spotify">🎵 Spotify — Playlist oficial</a>
+    <a href="https://bit.ly/mundial2026-ytmusic" target="_blank" class="btn-music btn-ytmusic">▶️ YouTube Music — Playlist oficial</a>
+  </div>
+
+  <!-- TABLA HORARIOS -->
+  <p class="sec-label">Comparativo</p>
+  <h2 style="font-size:1.9rem;margin-bottom:1.25rem">El mismo partido, tu hora</h2>
+  <table class="ztable">
+    <thead><tr><th>Partido</th><th>🇵🇪🇨🇴 Lima/Bogotá</th><th>🇦🇷🇨🇱 Bs As/Stgo</th><th>🇲🇽 CDMX</th></tr></thead>
+    <tbody>
+      <tr><td>🇲🇽 México vs 🇿🇦 Sudáfrica <small style="color:var(--s)">(11 jun)</small></td><td>14:00</td><td>16:00</td><td>13:00</td></tr>
+      <tr><td>🇧🇷 Brasil vs 🇲🇦 Marruecos <small style="color:var(--s)">(13 jun)</small></td><td>18:00</td><td>20:00</td><td>17:00</td></tr>
+      <tr><td>🇦🇷 Argentina vs 🇩🇿 Argelia <small style="color:var(--s)">(16 jun)</small></td><td>21:00</td><td>23:00</td><td>20:00</td></tr>
+      <tr><td>🇨🇴 Colombia vs 🇵🇹 Portugal <small style="color:var(--s)">(27 jun)</small></td><td>20:30</td><td>22:30</td><td>19:30</td></tr>
+      <tr><td>🏆 Gran Final <small style="color:var(--s)">(19 jul)</small></td><td>16:00</td><td>18:00</td><td>15:00</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- PAGO -->
+<div class="pago-sec" id="comprar">
+  <p class="sec-label">Precio de lanzamiento</p>
+  <h2>Consigue el tuyo ahora</h2>
+  <p>Paga una vez. Los 104 partidos en tu calendario para siempre.</p>
+  <div class="prices-big">
+    <span class="pbig sol">S/ 3</span>
+    <span class="psep">·</span>
+    <span class="pbig usd">US$ 1</span>
+  </div>
+  <span class="price-note">soles en Perú &nbsp;|&nbsp; dólar internacional &nbsp;|&nbsp; pago único</span>
+
+  <div class="pay-tabs">
+    <button class="ptab active" onclick="showPayTab('yape')">🇵🇪 Yape / Plin</button>
+    <button class="ptab" onclick="showPayTab('paypal')">🌎 PayPal / Tarjeta</button>
+  </div>
+
+  <!-- YAPE/PLIN PANEL -->
+  <div class="pay-panel active" id="tab-yape">
+    <div class="yape-box">
+      <h4>📲 Pago con Yape o Plin — S/ 3</h4>
+      <div class="pay-step"><div class="pn">1</div><p>Yapea o Plinea <strong>S/ 3</strong> al número:</p></div>
+      <div class="num-display">
+        <span id="num-yape">+51 997 362 604</span>
+        <button class="copy-btn" onclick="copyNum()">Copiar</button>
+      </div>
+      <div class="pay-step"><div class="pn">2</div><p>Elige tu zona horaria y toca el botón de WhatsApp.</p></div>
+      <div class="pay-step"><div class="pn">3</div><p>Envía la <strong>captura del pago</strong> por WhatsApp. Recibes el archivo en <strong>menos de 5 min</strong>.</p></div>
+    </div>
+    <div style="margin-bottom:1rem">
+      <p style="font-size:.8rem;color:var(--s);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:.6rem">Elige tu zona y escríbenos:</p>
+      <div style="display:flex;flex-direction:column;gap:.6rem">
+        <button class="btn-zona" onclick="openModal('pe-co')" style="max-width:100%"><span class="flag">🇵🇪🇨🇴</span><span class="info">Perú / Colombia<small>Hora Lima · Bogotá</small></span></button>
+        <button class="btn-zona" onclick="openModal('ar-ch')" style="max-width:100%"><span class="flag">🇦🇷🇨🇱</span><span class="info">Argentina / Chile<small>Hora Buenos Aires · Santiago</small></span></button>
+        <button class="btn-zona" onclick="openModal('mx')" style="max-width:100%"><span class="flag">🇲🇽</span><span class="info">México<small>Hora Ciudad de México</small></span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAYPAL PANEL -->
+  <div class="pay-panel" id="tab-paypal">
+    <div class="paypal-box">
+      <h4>💳 Pago con PayPal o Tarjeta — US$ 1</h4>
+      <div class="pay-step" style="margin-bottom:1rem"><div class="pn">1</div><p>Elige tu zona horaria. El botón te lleva al pago en PayPal (acepta tarjeta sin cuenta).</p></div>
+      <div class="pay-step"><div class="pn">2</div><p>Completa el pago e incluye tu <strong>WhatsApp o email</strong> en la nota. Te enviamos el archivo de inmediato.</p></div>
+    </div>
+    <div class="zona-pay-btns">
+      <a class="btn-paypal" href="https://www.paypal.com/paypalme/martincabrera?amount=1&currency_code=USD&item_name=Fixture+Mundial+2026+PE-CO" target="_blank">
+        <span><span class="pp-flag">🇵🇪🇨🇴</span> Perú / Colombia — Lima/Bogotá</span>
+        <span class="pp-right"><span class="pp-logo">PayPal</span> US$1</span>
+      </a>
+      <a class="btn-paypal" href="https://www.paypal.com/paypalme/martincabrera?amount=1&currency_code=USD&item_name=Fixture+Mundial+2026+AR-CH" target="_blank">
+        <span><span class="pp-flag">🇦🇷🇨🇱</span> Argentina / Chile — Bs As/Santiago</span>
+        <span class="pp-right"><span class="pp-logo">PayPal</span> US$1</span>
+      </a>
+      <a class="btn-paypal" href="https://www.paypal.com/paypalme/martincabrera?amount=1&currency_code=USD&item_name=Fixture+Mundial+2026+MX" target="_blank">
+        <span><span class="pp-flag">🇲🇽</span> México — Ciudad de México</span>
+        <span class="pp-right"><span class="pp-logo">PayPal</span> US$1</span>
+      </a>
+    </div>
+    <p style="font-size:.75rem;color:var(--s);margin-top:.8rem">¿No tienes PayPal? En la pantalla de pago elige "Pagar con tarjeta" sin necesidad de crear cuenta.</p>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="sec" style="padding-top:0">
+  <p class="sec-label">Preguntas frecuentes</p>
+  <h2>FAQ</h2>
+  <ul class="faq">
+    <li class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">¿Funciona en iPhone? <span class="faq-arr">▼</span></button><div class="faq-a">Sí. Al abrir el archivo .ics desde WhatsApp o correo, iOS te pregunta si deseas agregar los eventos a Apple Calendar. Compatible con iOS 12 en adelante.</div></li>
+    <li class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">¿Y en Android / Google Calendar? <span class="faq-arr">▼</span></button><div class="faq-a">Sí. Abre el archivo .ics desde tu gestor o correo. Android lo detecta y lo importa en Google Calendar automáticamente. También puedes importarlo manualmente desde google.com/calendar → Configuración → Importar.</div></li>
+    <li class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">¿Funciona en Outlook? <span class="faq-arr">▼</span></button><div class="faq-a">Sí. El archivo .ics es compatible con Outlook en PC, Mac y web. Doble clic en el archivo y Outlook lo importa directamente.</div></li>
+    <li class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">¿Puedo pagar con tarjeta sin tener PayPal? <span class="faq-arr">▼</span></button><div class="faq-a">Sí. En la pantalla de pago de PayPal hay una opción "Pagar con tarjeta de crédito o débito" que no requiere crear cuenta. Acepta Visa, Mastercard y American Express.</div></li>
+    <li class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">¿Los horarios son correctos? <span class="faq-arr">▼</span></button><div class="faq-a">Los horarios provienen del calendario oficial FIFA confirmado y están convertidos matemáticamente a cada zona horaria. Son precisos al minuto.</div></li>
+    <li class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">¿Cuánto tarda en llegar? <span class="faq-arr">▼</span></button><div class="faq-a">Menos de 5 minutos tras confirmar el pago. Te enviamos el archivo por WhatsApp o al correo que nos indiques.</div></li>
+    <li class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">¿Para qué sirve el link de música en el calendario? <span class="faq-arr">▼</span></button><div class="faq-a">Cada evento incluye en su descripción el link a la playlist oficial del Mundial 2026 en Spotify y YouTube Music. Al tocar el evento en tu calendario, ves el link y puedes abrir la música directamente.</div></li>
+    <li class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">¿Puedo pedir la versión de otra zona? <span class="faq-arr">▼</span></button><div class="faq-a">Claro. Si pagas una versión y necesitas otra zona, escríbenos y te la enviamos sin costo adicional.</div></li>
+  </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>⚽ Fixture Mundial 2026 · <a href="https://cabrera.pe" target="_blank">cabrera.pe</a> · Contacto: <a href="https://wa.me/51997362604" target="_blank">WhatsApp</a></p>
+  <p style="margin-top:.4rem">Este producto no está afiliado ni patrocinado por FIFA™. Los datos del calendario son de dominio público.</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-ov" id="modal" onclick="closeOut(event)">
+  <div class="modal">
+    <button class="modal-x" onclick="closeModal()">✕</button>
+    <h3 id="m-titulo">Obtener fixture</h3>
+    <span class="m-zona" id="m-zona"></span>
+    <div class="modal-tabs">
+      <button class="mtab active" onclick="showMTab('m-yape',this)">🇵🇪 Yape</button>
+      <button class="mtab" onclick="showMTab('m-plin',this)">Plin</button>
+      <button class="mtab" onclick="showMTab('m-pp',this)">💳 PayPal</button>
+    </div>
+    <!-- Yape -->
+    <div class="mpanel active" id="m-yape">
+      <div class="pay-step"><div class="pn">1</div><p>Yapea <strong>S/ 3</strong> al <strong>+51 997 362 604</strong></p></div>
+      <div class="pay-step"><div class="pn">2</div><p>Toca el botón y envíanos la captura por WhatsApp</p></div>
+      <a href="#" class="btn-wa" id="wa-yape" target="_blank">💬 Confirmar pago por WhatsApp</a>
+    </div>
+    <!-- Plin -->
+    <div class="mpanel" id="m-plin">
+      <div class="pay-step"><div class="pn">1</div><p>Plinea <strong>S/ 3</strong> al <strong>+51 997 362 604</strong></p></div>
+      <div class="pay-step"><div class="pn">2</div><p>Toca el botón y envíanos la captura por WhatsApp</p></div>
+      <a href="#" class="btn-wa" id="wa-plin" target="_blank">💬 Confirmar pago por WhatsApp</a>
+    </div>
+    <!-- PayPal -->
+    <div class="mpanel" id="m-pp">
+      <div class="pay-step"><div class="pn">1</div><p>Paga <strong>US$ 1</strong> por PayPal (acepta tarjeta sin cuenta)</p></div>
+      <div class="pay-step"><div class="pn">2</div><p>Incluye tu <strong>WhatsApp o email</strong> en la nota del pago</p></div>
+      <a href="#" class="btn-wa" id="pp-btn" target="_blank" style="background:#ffc439;color:#003087">💳 Pagar US$1 por PayPal</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const ZONAS = {
+  'pe-co': { label:'🇵🇪🇨🇴 Perú / Colombia — Lima/Bogotá', ics:'PE-CO', pp_item:'Fixture+Mundial+2026+PE-CO' },
+  'ar-ch': { label:'🇦🇷🇨🇱 Argentina / Chile — Bs As/Santiago', ics:'AR-CH', pp_item:'Fixture+Mundial+2026+AR-CH' },
+  'mx':    { label:'🇲🇽 México — Ciudad de México', ics:'MX', pp_item:'Fixture+Mundial+2026+MX' },
+};
+const WA = '51997362604';
+const PP_USER = 'martincabrera'; // ← tu usuario PayPal.me
+
+let zonaActual = '';
+
+function openModal(zona){
+  zonaActual = zona;
+  const d = ZONAS[zona];
+  document.getElementById('m-titulo').textContent = 'Obtener fixture · '+d.label.split('—')[0].trim();
+  document.getElementById('m-zona').textContent = d.label;
+  const msg = encodeURIComponent(`Hola! Pagué el fixture del Mundial 2026 (${d.label}). Adjunto captura 🙌`);
+  document.getElementById('wa-yape').href = `https://wa.me/${WA}?text=${msg}`;
+  document.getElementById('wa-plin').href = `https://wa.me/${WA}?text=${msg}`;
+  document.getElementById('pp-btn').href  = `https://www.paypal.com/paypalme/${PP_USER}?amount=1&currency_code=USD&item_name=${d.pp_item}`;
+  // reset tabs
+  document.querySelectorAll('.mtab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.mpanel').forEach(p=>p.classList.remove('active'));
+  document.querySelector('.mtab').classList.add('active');
+  document.getElementById('m-yape').classList.add('active');
+  document.getElementById('modal').classList.add('on');
+  document.body.style.overflow='hidden';
+}
+
+function closeModal(){ document.getElementById('modal').classList.remove('on'); document.body.style.overflow=''; }
+function closeOut(e){ if(e.target.id==='modal') closeModal(); }
+
+function showMTab(id, btn){
+  document.querySelectorAll('.mtab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.mpanel').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(id).classList.add('active');
+}
+
+function showPayTab(id){
+  document.querySelectorAll('.ptab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.pay-panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  event.target.classList.add('active');
+}
+
+function toggleFaq(btn){
+  const item=btn.parentElement, ans=item.querySelector('.faq-a'), open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-a').classList.remove('open');});
+  if(!open){item.classList.add('open');ans.classList.add('open');}
+}
+
+function copyNum(){
+  navigator.clipboard.writeText('+51997362604').then(()=>{
+    const btn=event.target; btn.textContent='¡Copiado!'; setTimeout(()=>btn.textContent='Copiar',2000);
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1777 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mundial2026//Fixture//ES
+X-WR-CALNAME:⚽ Mundial 2026 — Lima/Bogotá
+X-WR-TIMEZONE:America/Lima
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Fixture completo FIFA World Cup 2026 - 104 partidos
+BEGIN:VEVENT
+UID:7be1afd3-d09f-40c2-bd5f-6baf32008edc
+DTSTART:20260611T190000Z
+DTEND:20260611T210000Z
+SUMMARY:⚽ 🇲🇽 México vs Sudáfrica 🇿🇦 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ México vs Sudáfrica\\n📍 Estadio Azteca — Ciudad de México\\n🗓 Fase de Grupos A\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio Azteca\, Ciudad de México
+CATEGORIES:Fase de Grupos A
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: México vs Sudáfrica
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e29c45f5-d207-496e-a236-4803f8e4f7b9
+DTSTART:20260612T020000Z
+DTEND:20260612T040000Z
+SUMMARY:⚽ 🇰🇷 Korea del Sur vs Chequia 🇨🇿 — 21:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Korea del Sur vs Chequia\\n📍 Estadio Akron — Guadalajara\\n🗓 Fase de Grupos A\\n⏰ Inicio: 21:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio Akron\, Guadalajara
+CATEGORIES:Fase de Grupos A
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Korea del Sur vs Chequia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:03eae1b3-47ef-45b1-b4b4-bea57cda634a
+DTSTART:20260619T010000Z
+DTEND:20260619T030000Z
+SUMMARY:⚽ 🇲🇽 México vs Korea del Sur 🇰🇷 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ México vs Korea del Sur\\n📍 Estadio Akron — Guadalajara\\n🗓 Fase de Grupos A\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio Akron\, Guadalajara
+CATEGORIES:Fase de Grupos A
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: México vs Korea del Sur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37a4a4ac-a1b7-4291-8e75-a3c740d63fcc
+DTSTART:20260618T160000Z
+DTEND:20260618T180000Z
+SUMMARY:⚽ 🇨🇿 Chequia vs Sudáfrica 🇿🇦 — 11:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Chequia vs Sudáfrica\\n📍 Mercedes-Benz Stadium — Atlanta\\n🗓 Fase de Grupos A\\n⏰ Inicio: 11:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+CATEGORIES:Fase de Grupos A
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Chequia vs Sudáfrica
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa86a834-4626-4836-9493-f4e6bc23fd4e
+DTSTART:20260625T010000Z
+DTEND:20260625T030000Z
+SUMMARY:⚽ 🇨🇿 Chequia vs México 🇲🇽 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Chequia vs México\\n📍 Estadio Azteca — Ciudad de México\\n🗓 Fase de Grupos A\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio Azteca\, Ciudad de México
+CATEGORIES:Fase de Grupos A
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Chequia vs México
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b0798a21-f451-49a2-88f9-ce339ef6680c
+DTSTART:20260625T010000Z
+DTEND:20260625T030000Z
+SUMMARY:⚽ 🇿🇦 Sudáfrica vs Korea del Sur 🇰🇷 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Sudáfrica vs Korea del Sur\\n📍 Estadio BBVA — Monterrey\\n🗓 Fase de Grupos A\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio BBVA\, Monterrey
+CATEGORIES:Fase de Grupos A
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Sudáfrica vs Korea del Sur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f88c54e8-23ad-4e4e-b24d-3147979fa6fe
+DTSTART:20260612T190000Z
+DTEND:20260612T210000Z
+SUMMARY:⚽ 🇨🇦 Canadá vs Bosnia y Herz. 🇧🇦 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Canadá vs Bosnia y Herz.\\n📍 BMO Field — Toronto\\n🗓 Fase de Grupos B\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BMO Field\, Toronto
+CATEGORIES:Fase de Grupos B
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Canadá vs Bosnia y Herz.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a6b4da96-c55a-418e-b069-f4cfb7303439
+DTSTART:20260613T190000Z
+DTEND:20260613T210000Z
+SUMMARY:⚽ 🇶🇦 Qatar vs Suiza 🇨🇭 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Qatar vs Suiza\\n📍 Levi's Stadium — San Francisco\\n🗓 Fase de Grupos B\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Levi's Stadium\, San Francisco
+CATEGORIES:Fase de Grupos B
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Qatar vs Suiza
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0de635fe-cedc-4366-899d-a04ae5643a80
+DTSTART:20260618T190000Z
+DTEND:20260618T210000Z
+SUMMARY:⚽ 🇨🇭 Suiza vs Bosnia y Herz. 🇧🇦 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Suiza vs Bosnia y Herz.\\n📍 SoFi Stadium — Los Ángeles\\n🗓 Fase de Grupos B\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:SoFi Stadium\, Los Ángeles
+CATEGORIES:Fase de Grupos B
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Suiza vs Bosnia y Herz.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:05cb4f36-68f6-437b-a104-f65e98bffbe6
+DTSTART:20260618T220000Z
+DTEND:20260619T000000Z
+SUMMARY:⚽ 🇨🇦 Canadá vs Qatar 🇶🇦 — 17:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Canadá vs Qatar\\n📍 BC Place — Vancouver\\n🗓 Fase de Grupos B\\n⏰ Inicio: 17:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BC Place\, Vancouver
+CATEGORIES:Fase de Grupos B
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Canadá vs Qatar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb24990c-0abe-4d28-8983-a3d707d0e409
+DTSTART:20260624T190000Z
+DTEND:20260624T210000Z
+SUMMARY:⚽ 🇨🇭 Suiza vs Canadá 🇨🇦 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Suiza vs Canadá\\n📍 BC Place — Vancouver\\n🗓 Fase de Grupos B\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BC Place\, Vancouver
+CATEGORIES:Fase de Grupos B
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Suiza vs Canadá
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:978f651b-e727-44b1-8a08-7b96152508b6
+DTSTART:20260625T040000Z
+DTEND:20260625T060000Z
+SUMMARY:⚽ 🇧🇦 Bosnia y Herz. vs Qatar 🇶🇦 — 23:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Bosnia y Herz. vs Qatar\\n📍 Lumen Field — Seattle\\n🗓 Fase de Grupos B\\n⏰ Inicio: 23:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lumen Field\, Seattle
+CATEGORIES:Fase de Grupos B
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Bosnia y Herz. vs Qatar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3910fac0-1fed-4120-a232-ceaa38b07f05
+DTSTART:20260613T220000Z
+DTEND:20260614T000000Z
+SUMMARY:⚽ 🇧🇷 Brasil vs Marruecos 🇲🇦 — 17:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Brasil vs Marruecos\\n📍 MetLife Stadium — Nueva York/NJ\\n🗓 Fase de Grupos C\\n⏰ Inicio: 17:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:MetLife Stadium\, Nueva York/NJ
+CATEGORIES:Fase de Grupos C
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Brasil vs Marruecos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:98132e2f-bc9b-4c95-8d04-b8c65504469d
+DTSTART:20260614T010000Z
+DTEND:20260614T030000Z
+SUMMARY:⚽ 🇭🇹 Haití vs Escocia 🏴󠁧󠁢󠁳󠁣󠁴󠁿 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Haití vs Escocia\\n📍 Gillette Stadium — Boston\\n🗓 Fase de Grupos C\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Gillette Stadium\, Boston
+CATEGORIES:Fase de Grupos C
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Haití vs Escocia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:49939624-11f6-47c7-9298-2c80f241c86f
+DTSTART:20260619T220000Z
+DTEND:20260620T000000Z
+SUMMARY:⚽ 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Escocia vs Marruecos 🇲🇦 — 17:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Escocia vs Marruecos\\n📍 Gillette Stadium — Boston\\n🗓 Fase de Grupos C\\n⏰ Inicio: 17:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Gillette Stadium\, Boston
+CATEGORIES:Fase de Grupos C
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Escocia vs Marruecos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37c4ae13-6a9d-4cea-8dfe-6ef09b4b2f06
+DTSTART:20260620T003000Z
+DTEND:20260620T023000Z
+SUMMARY:⚽ 🇧🇷 Brasil vs Haití 🇭🇹 — 19:30
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Brasil vs Haití\\n📍 Lincoln Financial Field — Filadelfia\\n🗓 Fase de Grupos C\\n⏰ Inicio: 19:30 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lincoln Financial Field\, Filadelfia
+CATEGORIES:Fase de Grupos C
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Brasil vs Haití
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9ddbc2ef-faa4-4ca4-aa44-5843331a16a1
+DTSTART:20260624T220000Z
+DTEND:20260625T000000Z
+SUMMARY:⚽ 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Escocia vs Brasil 🇧🇷 — 17:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Escocia vs Brasil\\n📍 Hard Rock Stadium — Miami\\n🗓 Fase de Grupos C\\n⏰ Inicio: 17:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Hard Rock Stadium\, Miami
+CATEGORIES:Fase de Grupos C
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Escocia vs Brasil
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1205c2ae-cb3a-4e3c-a6d5-466f7c598805
+DTSTART:20260624T220000Z
+DTEND:20260625T000000Z
+SUMMARY:⚽ 🇲🇦 Marruecos vs Haití 🇭🇹 — 17:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Marruecos vs Haití\\n📍 Mercedes-Benz Stadium — Atlanta\\n🗓 Fase de Grupos C\\n⏰ Inicio: 17:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+CATEGORIES:Fase de Grupos C
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Marruecos vs Haití
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:debe4bee-c957-4d77-81be-c6f898a7a3fb
+DTSTART:20260613T010000Z
+DTEND:20260613T030000Z
+SUMMARY:⚽ 🇺🇸 Estados Unidos vs Paraguay 🇵🇾 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Estados Unidos vs Paraguay\\n📍 SoFi Stadium — Los Ángeles\\n🗓 Fase de Grupos D\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:SoFi Stadium\, Los Ángeles
+CATEGORIES:Fase de Grupos D
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Estados Unidos vs Paraguay
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60ab9be5-3b52-4f63-847c-5580a15cc2a2
+DTSTART:20260614T040000Z
+DTEND:20260614T060000Z
+SUMMARY:⚽ 🇦🇺 Australia vs Turquía 🇹🇷 — 23:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Australia vs Turquía\\n📍 BC Place — Vancouver\\n🗓 Fase de Grupos D\\n⏰ Inicio: 23:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BC Place\, Vancouver
+CATEGORIES:Fase de Grupos D
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Australia vs Turquía
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f463ea00-c627-4715-9df9-457ccb49bc9a
+DTSTART:20260619T190000Z
+DTEND:20260619T210000Z
+SUMMARY:⚽ 🇺🇸 Estados Unidos vs Australia 🇦🇺 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Estados Unidos vs Australia\\n📍 Lumen Field — Seattle\\n🗓 Fase de Grupos D\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lumen Field\, Seattle
+CATEGORIES:Fase de Grupos D
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Estados Unidos vs Australia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:91136bf6-cb6d-4fc1-b72c-9f8746e07f4b
+DTSTART:20260620T030000Z
+DTEND:20260620T050000Z
+SUMMARY:⚽ 🇹🇷 Turquía vs Paraguay 🇵🇾 — 22:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Turquía vs Paraguay\\n📍 Levi's Stadium — San Francisco\\n🗓 Fase de Grupos D\\n⏰ Inicio: 22:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Levi's Stadium\, San Francisco
+CATEGORIES:Fase de Grupos D
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Turquía vs Paraguay
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd8e4c1c-fa3e-4fec-8dfa-e6b165f8feb5
+DTSTART:20260626T020000Z
+DTEND:20260626T040000Z
+SUMMARY:⚽ 🇹🇷 Turquía vs Estados Unidos 🇺🇸 — 21:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Turquía vs Estados Unidos\\n📍 SoFi Stadium — Los Ángeles\\n🗓 Fase de Grupos D\\n⏰ Inicio: 21:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:SoFi Stadium\, Los Ángeles
+CATEGORIES:Fase de Grupos D
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Turquía vs Estados Unidos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5cd9cad7-8d9e-45d2-a94d-03374d6b7223
+DTSTART:20260626T020000Z
+DTEND:20260626T040000Z
+SUMMARY:⚽ 🇵🇾 Paraguay vs Australia 🇦🇺 — 21:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Paraguay vs Australia\\n📍 Levi's Stadium — San Francisco\\n🗓 Fase de Grupos D\\n⏰ Inicio: 21:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Levi's Stadium\, San Francisco
+CATEGORIES:Fase de Grupos D
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Paraguay vs Australia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea067132-ce6d-47b9-b419-42135413c608
+DTSTART:20260614T170000Z
+DTEND:20260614T190000Z
+SUMMARY:⚽ 🇩🇪 Alemania vs Costa de Marfil 🇨🇮 — 12:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Alemania vs Costa de Marfil\\n📍 NRG Stadium — Houston\\n🗓 Fase de Grupos E\\n⏰ Inicio: 12:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:NRG Stadium\, Houston
+CATEGORIES:Fase de Grupos E
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Alemania vs Costa de Marfil
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c29dee9e-5677-4d17-a112-c84b4ad24a61
+DTSTART:20260614T230000Z
+DTEND:20260615T010000Z
+SUMMARY:⚽ 🇨🇮 Costa de Marfil vs Ecuador 🇪🇨 — 18:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Costa de Marfil vs Ecuador\\n📍 Lincoln Financial Field — Filadelfia\\n🗓 Fase de Grupos E\\n⏰ Inicio: 18:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lincoln Financial Field\, Filadelfia
+CATEGORIES:Fase de Grupos E
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Costa de Marfil vs Ecuador
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2669ad21-a343-4fdd-a3c9-6c7d002d7982
+DTSTART:20260620T200000Z
+DTEND:20260620T220000Z
+SUMMARY:⚽ 🇩🇪 Alemania vs Costa de Marfil 🇨🇮 — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Alemania vs Costa de Marfil\\n📍 BMO Field — Toronto\\n🗓 Fase de Grupos E\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BMO Field\, Toronto
+CATEGORIES:Fase de Grupos E
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Alemania vs Costa de Marfil
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:44b180b5-65f3-457e-8be7-8a6462bb3c4a
+DTSTART:20260621T000000Z
+DTEND:20260621T020000Z
+SUMMARY:⚽ 🇪🇨 Ecuador vs Curaçao 🇨🇼 — 19:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Ecuador vs Curaçao\\n📍 Arrowhead Stadium — Kansas City\\n🗓 Fase de Grupos E\\n⏰ Inicio: 19:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Arrowhead Stadium\, Kansas City
+CATEGORIES:Fase de Grupos E
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Ecuador vs Curaçao
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d63c5b26-0822-4a94-83f8-82f6b65fc692
+DTSTART:20260625T200000Z
+DTEND:20260625T220000Z
+SUMMARY:⚽ 🇨🇼 Curaçao vs Costa de Marfil 🇨🇮 — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Curaçao vs Costa de Marfil\\n📍 Lincoln Financial Field — Filadelfia\\n🗓 Fase de Grupos E\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lincoln Financial Field\, Filadelfia
+CATEGORIES:Fase de Grupos E
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Curaçao vs Costa de Marfil
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a5edd894-76df-43fd-b7f6-c31e1531211c
+DTSTART:20260625T200000Z
+DTEND:20260625T220000Z
+SUMMARY:⚽ 🇪🇨 Ecuador vs Alemania 🇩🇪 — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Ecuador vs Alemania\\n📍 MetLife Stadium — Nueva York/NJ\\n🗓 Fase de Grupos E\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:MetLife Stadium\, Nueva York/NJ
+CATEGORIES:Fase de Grupos E
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Ecuador vs Alemania
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:513b06f2-0828-4158-87a2-e41b8028bc29
+DTSTART:20260614T200000Z
+DTEND:20260614T220000Z
+SUMMARY:⚽ 🇳🇱 Países Bajos vs Japón 🇯🇵 — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Países Bajos vs Japón\\n📍 AT&T Stadium — Dallas\\n🗓 Fase de Grupos F\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:AT&T Stadium\, Dallas
+CATEGORIES:Fase de Grupos F
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Países Bajos vs Japón
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:005fba2a-1aba-49d3-96dc-544a13cb560e
+DTSTART:20260615T020000Z
+DTEND:20260615T040000Z
+SUMMARY:⚽ 🇸🇪 Suecia vs Túnez 🇹🇳 — 21:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Suecia vs Túnez\\n📍 Estadio BBVA — Monterrey\\n🗓 Fase de Grupos F\\n⏰ Inicio: 21:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio BBVA\, Monterrey
+CATEGORIES:Fase de Grupos F
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Suecia vs Túnez
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5008bb19-b96a-4020-b0fa-0013d30c62d3
+DTSTART:20260620T170000Z
+DTEND:20260620T190000Z
+SUMMARY:⚽ 🇸🇪 Suecia vs Países Bajos 🇳🇱 — 12:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Suecia vs Países Bajos\\n📍 NRG Stadium — Houston\\n🗓 Fase de Grupos F\\n⏰ Inicio: 12:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:NRG Stadium\, Houston
+CATEGORIES:Fase de Grupos F
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Suecia vs Países Bajos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5aff14d-888c-477b-85bd-7736e2bac1c8
+DTSTART:20260621T040000Z
+DTEND:20260621T060000Z
+SUMMARY:⚽ 🇹🇳 Túnez vs Japón 🇯🇵 — 23:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Túnez vs Japón\\n📍 Estadio BBVA — Monterrey\\n🗓 Fase de Grupos F\\n⏰ Inicio: 23:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio BBVA\, Monterrey
+CATEGORIES:Fase de Grupos F
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Túnez vs Japón
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7194b1e5-f615-4ead-9276-7c2f0349edb2
+DTSTART:20260625T230000Z
+DTEND:20260626T010000Z
+SUMMARY:⚽ 🇯🇵 Japón vs Suecia 🇸🇪 — 18:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Japón vs Suecia\\n📍 AT&T Stadium — Dallas\\n🗓 Fase de Grupos F\\n⏰ Inicio: 18:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:AT&T Stadium\, Dallas
+CATEGORIES:Fase de Grupos F
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Japón vs Suecia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d2fe04c-2a2c-437a-91c8-04925a26ee9f
+DTSTART:20260625T230000Z
+DTEND:20260626T010000Z
+SUMMARY:⚽ 🇹🇳 Túnez vs Países Bajos 🇳🇱 — 18:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Túnez vs Países Bajos\\n📍 Arrowhead Stadium — Kansas City\\n🗓 Fase de Grupos F\\n⏰ Inicio: 18:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Arrowhead Stadium\, Kansas City
+CATEGORIES:Fase de Grupos F
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Túnez vs Países Bajos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47fc53b3-4d58-418b-b03e-4745abe5f6d3
+DTSTART:20260615T190000Z
+DTEND:20260615T210000Z
+SUMMARY:⚽ 🇧🇪 Bélgica vs Egipto 🇪🇬 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Bélgica vs Egipto\\n📍 Lumen Field — Seattle\\n🗓 Fase de Grupos G\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lumen Field\, Seattle
+CATEGORIES:Fase de Grupos G
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Bélgica vs Egipto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:569c24e9-d694-4bb9-a3ec-5693a0d378fb
+DTSTART:20260616T010000Z
+DTEND:20260616T030000Z
+SUMMARY:⚽ 🇮🇷 Irán vs Nueva Zelanda 🇳🇿 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Irán vs Nueva Zelanda\\n📍 SoFi Stadium — Los Ángeles\\n🗓 Fase de Grupos G\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:SoFi Stadium\, Los Ángeles
+CATEGORIES:Fase de Grupos G
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Irán vs Nueva Zelanda
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3c34caa8-d120-4b4e-94a1-e45f88da7e22
+DTSTART:20260621T190000Z
+DTEND:20260621T210000Z
+SUMMARY:⚽ 🇧🇪 Bélgica vs Irán 🇮🇷 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Bélgica vs Irán\\n📍 SoFi Stadium — Los Ángeles\\n🗓 Fase de Grupos G\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:SoFi Stadium\, Los Ángeles
+CATEGORIES:Fase de Grupos G
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Bélgica vs Irán
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:18f8f07d-7bd3-41b2-bcd2-b09db4a547c1
+DTSTART:20260622T010000Z
+DTEND:20260622T030000Z
+SUMMARY:⚽ 🇳🇿 Nueva Zelanda vs Egipto 🇪🇬 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Nueva Zelanda vs Egipto\\n📍 BC Place — Vancouver\\n🗓 Fase de Grupos G\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BC Place\, Vancouver
+CATEGORIES:Fase de Grupos G
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Nueva Zelanda vs Egipto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f39fe010-092d-4753-965f-2029af780eea
+DTSTART:20260627T030000Z
+DTEND:20260627T050000Z
+SUMMARY:⚽ 🇪🇬 Egipto vs Irán 🇮🇷 — 22:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Egipto vs Irán\\n📍 Lumen Field — Seattle\\n🗓 Fase de Grupos G\\n⏰ Inicio: 22:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lumen Field\, Seattle
+CATEGORIES:Fase de Grupos G
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Egipto vs Irán
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:784f16aa-ca0f-4169-a3cb-54df821dd521
+DTSTART:20260627T030000Z
+DTEND:20260627T050000Z
+SUMMARY:⚽ 🇳🇿 Nueva Zelanda vs Bélgica 🇧🇪 — 22:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Nueva Zelanda vs Bélgica\\n📍 BC Place — Vancouver\\n🗓 Fase de Grupos G\\n⏰ Inicio: 22:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BC Place\, Vancouver
+CATEGORIES:Fase de Grupos G
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Nueva Zelanda vs Bélgica
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3ccba6ed-7f5b-4746-ab4f-f965e5c9f913
+DTSTART:20260615T160000Z
+DTEND:20260615T180000Z
+SUMMARY:⚽ 🇪🇸 España vs Cabo Verde 🇨🇻 — 11:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ España vs Cabo Verde\\n📍 Mercedes-Benz Stadium — Atlanta\\n🗓 Fase de Grupos H\\n⏰ Inicio: 11:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+CATEGORIES:Fase de Grupos H
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: España vs Cabo Verde
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a22f9782-9e1c-4639-970b-0d2b93f5e1e8
+DTSTART:20260615T220000Z
+DTEND:20260616T000000Z
+SUMMARY:⚽ 🇸🇦 Arabia Saudita vs Uruguay 🇺🇾 — 17:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Arabia Saudita vs Uruguay\\n📍 Hard Rock Stadium — Miami\\n🗓 Fase de Grupos H\\n⏰ Inicio: 17:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Hard Rock Stadium\, Miami
+CATEGORIES:Fase de Grupos H
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Arabia Saudita vs Uruguay
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47a7cf0d-4502-4ef2-b3ab-10f5e4ea8593
+DTSTART:20260621T160000Z
+DTEND:20260621T180000Z
+SUMMARY:⚽ 🇪🇸 España vs Arabia Saudita 🇸🇦 — 11:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ España vs Arabia Saudita\\n📍 Mercedes-Benz Stadium — Atlanta\\n🗓 Fase de Grupos H\\n⏰ Inicio: 11:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+CATEGORIES:Fase de Grupos H
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: España vs Arabia Saudita
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c31ae3b2-27af-4004-a1eb-06219fb9d91a
+DTSTART:20260621T220000Z
+DTEND:20260622T000000Z
+SUMMARY:⚽ 🇺🇾 Uruguay vs Cabo Verde 🇨🇻 — 17:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Uruguay vs Cabo Verde\\n📍 Hard Rock Stadium — Miami\\n🗓 Fase de Grupos H\\n⏰ Inicio: 17:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Hard Rock Stadium\, Miami
+CATEGORIES:Fase de Grupos H
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Uruguay vs Cabo Verde
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52118e17-4b74-46a8-8921-73ea10651e28
+DTSTART:20260627T010000Z
+DTEND:20260627T030000Z
+SUMMARY:⚽ 🇺🇾 Uruguay vs España 🇪🇸 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Uruguay vs España\\n📍 Estadio Akron — Guadalajara\\n🗓 Fase de Grupos H\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio Akron\, Guadalajara
+CATEGORIES:Fase de Grupos H
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Uruguay vs España
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ce19cbc7-7509-4348-a1af-115d20cb4b69
+DTSTART:20260627T000000Z
+DTEND:20260627T020000Z
+SUMMARY:⚽ 🇨🇻 Cabo Verde vs Arabia Saudita 🇸🇦 — 19:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Cabo Verde vs Arabia Saudita\\n📍 NRG Stadium — Houston\\n🗓 Fase de Grupos H\\n⏰ Inicio: 19:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:NRG Stadium\, Houston
+CATEGORIES:Fase de Grupos H
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Cabo Verde vs Arabia Saudita
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8871da04-c0bf-4d81-b4c3-801cd49198bf
+DTSTART:20260616T190000Z
+DTEND:20260616T210000Z
+SUMMARY:⚽ 🇫🇷 Francia vs Senegal 🇸🇳 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Francia vs Senegal\\n📍 MetLife Stadium — Nueva York/NJ\\n🗓 Fase de Grupos I\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:MetLife Stadium\, Nueva York/NJ
+CATEGORIES:Fase de Grupos I
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Francia vs Senegal
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9e0f9ebf-dc1e-4776-8a4d-51077cfa3782
+DTSTART:20260616T220000Z
+DTEND:20260617T000000Z
+SUMMARY:⚽ 🇮🇶 Irak vs Noruega 🇳🇴 — 17:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Irak vs Noruega\\n📍 Gillette Stadium — Boston\\n🗓 Fase de Grupos I\\n⏰ Inicio: 17:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Gillette Stadium\, Boston
+CATEGORIES:Fase de Grupos I
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Irak vs Noruega
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ce6457bb-f75a-4a78-af10-7a7e1c29b9b5
+DTSTART:20260622T210000Z
+DTEND:20260622T230000Z
+SUMMARY:⚽ 🇮🇶 Irak vs Francia 🇫🇷 — 16:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Irak vs Francia\\n📍 Lincoln Financial Field — Filadelfia\\n🗓 Fase de Grupos I\\n⏰ Inicio: 16:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lincoln Financial Field\, Filadelfia
+CATEGORIES:Fase de Grupos I
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Irak vs Francia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:36bb1535-0954-4de3-8759-7763348e6215
+DTSTART:20260623T000000Z
+DTEND:20260623T020000Z
+SUMMARY:⚽ 🇳🇴 Noruega vs Senegal 🇸🇳 — 19:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Noruega vs Senegal\\n📍 MetLife Stadium — Nueva York/NJ\\n🗓 Fase de Grupos I\\n⏰ Inicio: 19:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:MetLife Stadium\, Nueva York/NJ
+CATEGORIES:Fase de Grupos I
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Noruega vs Senegal
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:12ed46a5-8684-49c0-90a4-ed4b59bca87e
+DTSTART:20260626T190000Z
+DTEND:20260626T210000Z
+SUMMARY:⚽ 🇳🇴 Noruega vs Francia 🇫🇷 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Noruega vs Francia\\n📍 Gillette Stadium — Boston\\n🗓 Fase de Grupos I\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Gillette Stadium\, Boston
+CATEGORIES:Fase de Grupos I
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Noruega vs Francia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6d793bd0-4586-4b97-9372-8f98d5f5173d
+DTSTART:20260626T190000Z
+DTEND:20260626T210000Z
+SUMMARY:⚽ 🇸🇳 Senegal vs Irak 🇮🇶 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Senegal vs Irak\\n📍 BMO Field — Toronto\\n🗓 Fase de Grupos I\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BMO Field\, Toronto
+CATEGORIES:Fase de Grupos I
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Senegal vs Irak
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff77fd4e-61a0-4033-8242-1bd68a481631
+DTSTART:20260617T010000Z
+DTEND:20260617T030000Z
+SUMMARY:⚽ 🇦🇷 Argentina vs Argelia 🇩🇿 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Argentina vs Argelia\\n📍 Arrowhead Stadium — Kansas City\\n🗓 Fase de Grupos J\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Arrowhead Stadium\, Kansas City
+CATEGORIES:Fase de Grupos J
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Argentina vs Argelia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:caef96c7-7412-4d18-9192-3196f038e849
+DTSTART:20260617T040000Z
+DTEND:20260617T060000Z
+SUMMARY:⚽ 🇦🇹 Austria vs Jordania 🇯🇴 — 23:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Austria vs Jordania\\n📍 Levi's Stadium — San Francisco\\n🗓 Fase de Grupos J\\n⏰ Inicio: 23:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Levi's Stadium\, San Francisco
+CATEGORIES:Fase de Grupos J
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Austria vs Jordania
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc27c5a2-b3c1-4011-baab-b96355d57200
+DTSTART:20260622T170000Z
+DTEND:20260622T190000Z
+SUMMARY:⚽ 🇦🇷 Argentina vs Austria 🇦🇹 — 12:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Argentina vs Austria\\n📍 AT&T Stadium — Dallas\\n🗓 Fase de Grupos J\\n⏰ Inicio: 12:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:AT&T Stadium\, Dallas
+CATEGORIES:Fase de Grupos J
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Argentina vs Austria
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ac04711d-235f-498a-95b0-edb8b1a4e10f
+DTSTART:20260623T030000Z
+DTEND:20260623T050000Z
+SUMMARY:⚽ 🇯🇴 Jordania vs Argelia 🇩🇿 — 22:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Jordania vs Argelia\\n📍 Levi's Stadium — San Francisco\\n🗓 Fase de Grupos J\\n⏰ Inicio: 22:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Levi's Stadium\, San Francisco
+CATEGORIES:Fase de Grupos J
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Jordania vs Argelia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c185a84-4d40-4c9e-b210-c535118f8ffd
+DTSTART:20260628T020000Z
+DTEND:20260628T040000Z
+SUMMARY:⚽ 🇦🇷 Argentina vs Jordania 🇯🇴 — 21:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Argentina vs Jordania\\n📍 AT&T Stadium — Dallas\\n🗓 Fase de Grupos J\\n⏰ Inicio: 21:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:AT&T Stadium\, Dallas
+CATEGORIES:Fase de Grupos J
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Argentina vs Jordania
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:abf61caa-e28b-432c-9685-554da9960354
+DTSTART:20260628T020000Z
+DTEND:20260628T040000Z
+SUMMARY:⚽ 🇩🇿 Argelia vs Austria 🇦🇹 — 21:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Argelia vs Austria\\n📍 Arrowhead Stadium — Kansas City\\n🗓 Fase de Grupos J\\n⏰ Inicio: 21:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Arrowhead Stadium\, Kansas City
+CATEGORIES:Fase de Grupos J
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Argelia vs Austria
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:267d30ec-f010-40e1-8d90-7e4fbd19dad8
+DTSTART:20260617T170000Z
+DTEND:20260617T190000Z
+SUMMARY:⚽ 🇵🇹 Portugal vs Congo DR 🇨🇩 — 12:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Portugal vs Congo DR\\n📍 NRG Stadium — Houston\\n🗓 Fase de Grupos K\\n⏰ Inicio: 12:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:NRG Stadium\, Houston
+CATEGORIES:Fase de Grupos K
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Portugal vs Congo DR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9ca24d24-1605-4355-8751-f7f5c0a919cb
+DTSTART:20260618T020000Z
+DTEND:20260618T040000Z
+SUMMARY:⚽ 🇺🇿 Uzbekistán vs Colombia 🇨🇴 — 21:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Uzbekistán vs Colombia\\n📍 Estadio Azteca — Ciudad de México\\n🗓 Fase de Grupos K\\n⏰ Inicio: 21:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio Azteca\, Ciudad de México
+CATEGORIES:Fase de Grupos K
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Uzbekistán vs Colombia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:09e41849-8baa-459a-9d63-1b256e94d3cb
+DTSTART:20260623T170000Z
+DTEND:20260623T190000Z
+SUMMARY:⚽ 🇵🇹 Portugal vs Uzbekistán 🇺🇿 — 12:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Portugal vs Uzbekistán\\n📍 NRG Stadium — Houston\\n🗓 Fase de Grupos K\\n⏰ Inicio: 12:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:NRG Stadium\, Houston
+CATEGORIES:Fase de Grupos K
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Portugal vs Uzbekistán
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c8f9f4a7-6a38-49fb-b323-5a844628ed42
+DTSTART:20260624T020000Z
+DTEND:20260624T040000Z
+SUMMARY:⚽ 🇨🇴 Colombia vs Congo DR 🇨🇩 — 21:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Colombia vs Congo DR\\n📍 Estadio Akron — Guadalajara\\n🗓 Fase de Grupos K\\n⏰ Inicio: 21:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio Akron\, Guadalajara
+CATEGORIES:Fase de Grupos K
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Colombia vs Congo DR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:48bc22cf-0c32-4131-8d03-5d5c5c13ef37
+DTSTART:20260627T233000Z
+DTEND:20260628T013000Z
+SUMMARY:⚽ 🇨🇴 Colombia vs Portugal 🇵🇹 — 18:30
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Colombia vs Portugal\\n📍 Hard Rock Stadium — Miami\\n🗓 Fase de Grupos K\\n⏰ Inicio: 18:30 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Hard Rock Stadium\, Miami
+CATEGORIES:Fase de Grupos K
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Colombia vs Portugal
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f6ef0dd-809d-471e-b6ea-9229c4147354
+DTSTART:20260627T233000Z
+DTEND:20260628T013000Z
+SUMMARY:⚽ 🇨🇩 Congo DR vs Uzbekistán 🇺🇿 — 18:30
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Congo DR vs Uzbekistán\\n📍 Mercedes-Benz Stadium — Atlanta\\n🗓 Fase de Grupos K\\n⏰ Inicio: 18:30 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+CATEGORIES:Fase de Grupos K
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Congo DR vs Uzbekistán
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c5b15e74-bb90-4926-811f-ed44ac87987b
+DTSTART:20260617T230000Z
+DTEND:20260618T010000Z
+SUMMARY:⚽ 🇬🇭 Ghana vs Panamá 🇵🇦 — 18:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Ghana vs Panamá\\n📍 BMO Field — Toronto\\n🗓 Fase de Grupos L\\n⏰ Inicio: 18:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BMO Field\, Toronto
+CATEGORIES:Fase de Grupos L
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Ghana vs Panamá
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8953d84f-a7e2-4377-9124-2a22f0f28310
+DTSTART:20260617T200000Z
+DTEND:20260617T220000Z
+SUMMARY:⚽ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Inglaterra vs Croacia 🇭🇷 — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Inglaterra vs Croacia\\n📍 AT&T Stadium — Dallas\\n🗓 Fase de Grupos L\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:AT&T Stadium\, Dallas
+CATEGORIES:Fase de Grupos L
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Inglaterra vs Croacia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:89bdf608-6602-4194-b9e2-eef6e4d6b986
+DTSTART:20260623T200000Z
+DTEND:20260623T220000Z
+SUMMARY:⚽ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Inglaterra vs Ghana 🇬🇭 — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Inglaterra vs Ghana\\n📍 Gillette Stadium — Boston\\n🗓 Fase de Grupos L\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Gillette Stadium\, Boston
+CATEGORIES:Fase de Grupos L
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Inglaterra vs Ghana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5402d003-e0d3-4fa4-8112-913b40a04aed
+DTSTART:20260623T230000Z
+DTEND:20260624T010000Z
+SUMMARY:⚽ 🇵🇦 Panamá vs Croacia 🇭🇷 — 18:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Panamá vs Croacia\\n📍 BMO Field — Toronto\\n🗓 Fase de Grupos L\\n⏰ Inicio: 18:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BMO Field\, Toronto
+CATEGORIES:Fase de Grupos L
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Panamá vs Croacia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94c2b4c2-76f5-46fd-97b5-e8feb97e689f
+DTSTART:20260627T210000Z
+DTEND:20260627T230000Z
+SUMMARY:⚽ 🇵🇦 Panamá vs Inglaterra 🏴󠁧󠁢󠁥󠁮󠁧󠁿 — 16:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Panamá vs Inglaterra\\n📍 MetLife Stadium — Nueva York/NJ\\n🗓 Fase de Grupos L\\n⏰ Inicio: 16:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:MetLife Stadium\, Nueva York/NJ
+CATEGORIES:Fase de Grupos L
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Panamá vs Inglaterra
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4648093d-31b7-4a33-98f0-be407a2859d3
+DTSTART:20260627T210000Z
+DTEND:20260627T230000Z
+SUMMARY:⚽ 🇭🇷 Croacia vs Ghana 🇬🇭 — 16:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Croacia vs Ghana\\n📍 Lincoln Financial Field — Filadelfia\\n🗓 Fase de Grupos L\\n⏰ Inicio: 16:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lincoln Financial Field\, Filadelfia
+CATEGORIES:Fase de Grupos L
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Croacia vs Ghana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5be93f66-017e-481c-9b01-3a1907e01ae8
+DTSTART:20260628T190000Z
+DTEND:20260628T210000Z
+SUMMARY:⚽ 2° Grupo A vs 2° Grupo B — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 2° Grupo A vs 2° Grupo B\\n📍 SoFi Stadium — Los Ángeles\\n🗓 Ronda de 32\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:SoFi Stadium\, Los Ángeles
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 2° Grupo A vs 2° Grupo B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8b230326-4a34-4cae-8f40-80e5fabbc3b9
+DTSTART:20260629T170000Z
+DTEND:20260629T190000Z
+SUMMARY:⚽ 1° Grupo C vs 2° Grupo F — 12:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo C vs 2° Grupo F\\n📍 NRG Stadium — Houston\\n🗓 Ronda de 32\\n⏰ Inicio: 12:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:NRG Stadium\, Houston
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo C vs 2° Grupo F
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8f18c44a-a452-44bb-9a8b-9e33784fd92e
+DTSTART:20260629T203000Z
+DTEND:20260629T223000Z
+SUMMARY:⚽ 1° Grupo E vs Mejor 3° — 15:30
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo E vs Mejor 3°\\n📍 Gillette Stadium — Boston\\n🗓 Ronda de 32\\n⏰ Inicio: 15:30 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Gillette Stadium\, Boston
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo E vs Mejor 3°
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4a0af640-0a7e-4e0f-9dc0-aed72f8eb88b
+DTSTART:20260630T010000Z
+DTEND:20260630T030000Z
+SUMMARY:⚽ 1° Grupo F vs 2° Grupo C — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo F vs 2° Grupo C\\n📍 Estadio BBVA — Monterrey\\n🗓 Ronda de 32\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio BBVA\, Monterrey
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo F vs 2° Grupo C
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:67144bda-1634-4384-b1db-33f2b59555e1
+DTSTART:20260630T170000Z
+DTEND:20260630T190000Z
+SUMMARY:⚽ 2° Grupo E vs 2° Grupo I — 12:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 2° Grupo E vs 2° Grupo I\\n📍 AT&T Stadium — Dallas\\n🗓 Ronda de 32\\n⏰ Inicio: 12:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:AT&T Stadium\, Dallas
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 2° Grupo E vs 2° Grupo I
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:79f69572-ce16-4a82-b8cf-4faf0361797c
+DTSTART:20260630T210000Z
+DTEND:20260630T230000Z
+SUMMARY:⚽ 1° Grupo I vs Mejor 3° — 16:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo I vs Mejor 3°\\n📍 MetLife Stadium — Nueva York/NJ\\n🗓 Ronda de 32\\n⏰ Inicio: 16:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:MetLife Stadium\, Nueva York/NJ
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo I vs Mejor 3°
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:58803dc7-f2db-4138-b027-920bda547f72
+DTSTART:20260701T010000Z
+DTEND:20260701T030000Z
+SUMMARY:⚽ 1° Grupo A vs Mejor 3° — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo A vs Mejor 3°\\n📍 Estadio Azteca — Ciudad de México\\n🗓 Ronda de 32\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio Azteca\, Ciudad de México
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo A vs Mejor 3°
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69f270cf-89f7-4dbd-9d94-ed8b90228f78
+DTSTART:20260701T160000Z
+DTEND:20260701T180000Z
+SUMMARY:⚽ 1° Grupo L vs Mejor 3° — 11:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo L vs Mejor 3°\\n📍 Mercedes-Benz Stadium — Atlanta\\n🗓 Ronda de 32\\n⏰ Inicio: 11:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo L vs Mejor 3°
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f66d1bc8-4785-4d56-af4f-2f188514dcf2
+DTSTART:20260701T200000Z
+DTEND:20260701T220000Z
+SUMMARY:⚽ 1° Grupo G vs Mejor 3° — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo G vs Mejor 3°\\n📍 Lumen Field — Seattle\\n🗓 Ronda de 32\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lumen Field\, Seattle
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo G vs Mejor 3°
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:67b67845-8913-4757-9f06-8df29389e653
+DTSTART:20260702T000000Z
+DTEND:20260702T020000Z
+SUMMARY:⚽ 1° Grupo D vs Mejor 3° — 19:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo D vs Mejor 3°\\n📍 Levi's Stadium — San Francisco\\n🗓 Ronda de 32\\n⏰ Inicio: 19:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Levi's Stadium\, San Francisco
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo D vs Mejor 3°
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33777536-94d7-481a-9de5-56b4c446a6ac
+DTSTART:20260702T190000Z
+DTEND:20260702T210000Z
+SUMMARY:⚽ 1° Grupo H vs 2° Grupo J — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo H vs 2° Grupo J\\n📍 SoFi Stadium — Los Ángeles\\n🗓 Ronda de 32\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:SoFi Stadium\, Los Ángeles
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo H vs 2° Grupo J
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6b6d7258-9e09-4880-8c0c-d1963f65f737
+DTSTART:20260702T230000Z
+DTEND:20260703T010000Z
+SUMMARY:⚽ 2° Grupo K vs 2° Grupo L — 18:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 2° Grupo K vs 2° Grupo L\\n📍 BMO Field — Toronto\\n🗓 Ronda de 32\\n⏰ Inicio: 18:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BMO Field\, Toronto
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 2° Grupo K vs 2° Grupo L
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e62d292b-5040-4719-84ac-65160aa9c775
+DTSTART:20260703T030000Z
+DTEND:20260703T050000Z
+SUMMARY:⚽ 1° Grupo B vs Mejor 3° — 22:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo B vs Mejor 3°\\n📍 BC Place — Vancouver\\n🗓 Ronda de 32\\n⏰ Inicio: 22:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BC Place\, Vancouver
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo B vs Mejor 3°
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9319567e-3dac-4b5e-9ce8-7bdacd9c707f
+DTSTART:20260703T180000Z
+DTEND:20260703T200000Z
+SUMMARY:⚽ 2° Grupo D vs 2° Grupo G — 13:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 2° Grupo D vs 2° Grupo G\\n📍 AT&T Stadium — Dallas\\n🗓 Ronda de 32\\n⏰ Inicio: 13:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:AT&T Stadium\, Dallas
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 2° Grupo D vs 2° Grupo G
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c7bf0c9-b243-46e4-b2f5-62c35a3c3f57
+DTSTART:20260703T220000Z
+DTEND:20260704T000000Z
+SUMMARY:⚽ 1° Grupo J vs 2° Grupo H — 17:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo J vs 2° Grupo H\\n📍 Hard Rock Stadium — Miami\\n🗓 Ronda de 32\\n⏰ Inicio: 17:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Hard Rock Stadium\, Miami
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo J vs 2° Grupo H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b0bcb205-8878-41e9-8497-4c49d4748352
+DTSTART:20260704T013000Z
+DTEND:20260704T033000Z
+SUMMARY:⚽ 1° Grupo K vs Mejor 3° — 20:30
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 1° Grupo K vs Mejor 3°\\n📍 Arrowhead Stadium — Kansas City\\n🗓 Ronda de 32\\n⏰ Inicio: 20:30 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Arrowhead Stadium\, Kansas City
+CATEGORIES:Ronda de 32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 1° Grupo K vs Mejor 3°
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d11ce109-4497-48db-8e13-6695338801fe
+DTSTART:20260704T170000Z
+DTEND:20260704T190000Z
+SUMMARY:⚽ Gan. P73 vs Gan. P75 — 12:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P73 vs Gan. P75\\n📍 NRG Stadium — Houston\\n🗓 Ronda de 16\\n⏰ Inicio: 12:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:NRG Stadium\, Houston
+CATEGORIES:Ronda de 16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P73 vs Gan. P75
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d8c55cd0-4723-4019-b127-4aa4d5efdfe9
+DTSTART:20260704T210000Z
+DTEND:20260704T230000Z
+SUMMARY:⚽ Gan. P74 vs Gan. P77 — 16:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P74 vs Gan. P77\\n📍 Lincoln Financial Field — Filadelfia\\n🗓 Ronda de 16\\n⏰ Inicio: 16:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lincoln Financial Field\, Filadelfia
+CATEGORIES:Ronda de 16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P74 vs Gan. P77
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ce9de352-6f31-409c-90c3-a45f83fcde9f
+DTSTART:20260705T200000Z
+DTEND:20260705T220000Z
+SUMMARY:⚽ Gan. P76 vs Gan. P78 — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P76 vs Gan. P78\\n📍 MetLife Stadium — Nueva York/NJ\\n🗓 Ronda de 16\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:MetLife Stadium\, Nueva York/NJ
+CATEGORIES:Ronda de 16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P76 vs Gan. P78
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:204db46d-26a2-4aa7-920a-e70ad63a52b7
+DTSTART:20260706T000000Z
+DTEND:20260706T020000Z
+SUMMARY:⚽ Gan. P79 vs Gan. P80 — 19:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P79 vs Gan. P80\\n📍 Estadio Azteca — Ciudad de México\\n🗓 Ronda de 16\\n⏰ Inicio: 19:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Estadio Azteca\, Ciudad de México
+CATEGORIES:Ronda de 16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P79 vs Gan. P80
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:81f959c7-8203-45f5-be2d-f7cb09f03334
+DTSTART:20260706T190000Z
+DTEND:20260706T210000Z
+SUMMARY:⚽ Gan. P83 vs Gan. P84 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P83 vs Gan. P84\\n📍 AT&T Stadium — Dallas\\n🗓 Ronda de 16\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:AT&T Stadium\, Dallas
+CATEGORIES:Ronda de 16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P83 vs Gan. P84
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:362dd678-fdb5-4859-bf53-1f783795bc53
+DTSTART:20260707T000000Z
+DTEND:20260707T020000Z
+SUMMARY:⚽ Gan. P81 vs Gan. P82 — 19:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P81 vs Gan. P82\\n📍 Lumen Field — Seattle\\n🗓 Ronda de 16\\n⏰ Inicio: 19:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Lumen Field\, Seattle
+CATEGORIES:Ronda de 16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P81 vs Gan. P82
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:845941f7-bc74-40b2-96fe-91a98c29ae7d
+DTSTART:20260707T160000Z
+DTEND:20260707T180000Z
+SUMMARY:⚽ Gan. P86 vs Gan. P88 — 11:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P86 vs Gan. P88\\n📍 Mercedes-Benz Stadium — Atlanta\\n🗓 Ronda de 16\\n⏰ Inicio: 11:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+CATEGORIES:Ronda de 16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P86 vs Gan. P88
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3aac6ea6-7f4c-40f5-82d1-0aaa45bd50a8
+DTSTART:20260707T200000Z
+DTEND:20260707T220000Z
+SUMMARY:⚽ Gan. P85 vs Gan. P87 — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P85 vs Gan. P87\\n📍 BC Place — Vancouver\\n🗓 Ronda de 16\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:BC Place\, Vancouver
+CATEGORIES:Ronda de 16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P85 vs Gan. P87
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3594872d-ba93-4853-83b8-7f62faa00a19
+DTSTART:20260709T200000Z
+DTEND:20260709T220000Z
+SUMMARY:⚽ Gan. P89 vs Gan. P90 — 15:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P89 vs Gan. P90\\n📍 Gillette Stadium — Boston\\n🗓 Cuartos de Final\\n⏰ Inicio: 15:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Gillette Stadium\, Boston
+CATEGORIES:Cuartos de Final
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P89 vs Gan. P90
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a513ccd9-d610-4034-9e83-17865a3d00d7
+DTSTART:20260710T190000Z
+DTEND:20260710T210000Z
+SUMMARY:⚽ Gan. P93 vs Gan. P94 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P93 vs Gan. P94\\n📍 SoFi Stadium — Los Ángeles\\n🗓 Cuartos de Final\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:SoFi Stadium\, Los Ángeles
+CATEGORIES:Cuartos de Final
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P93 vs Gan. P94
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf3b7546-51df-43d6-93e9-d78d64610b7f
+DTSTART:20260710T210000Z
+DTEND:20260710T230000Z
+SUMMARY:⚽ Gan. P91 vs Gan. P92 — 16:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P91 vs Gan. P92\\n📍 Hard Rock Stadium — Miami\\n🗓 Cuartos de Final\\n⏰ Inicio: 16:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Hard Rock Stadium\, Miami
+CATEGORIES:Cuartos de Final
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P91 vs Gan. P92
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de743cd3-30d0-43a0-b11e-01d35c76ef78
+DTSTART:20260711T010000Z
+DTEND:20260711T030000Z
+SUMMARY:⚽ Gan. P95 vs Gan. P96 — 20:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Gan. P95 vs Gan. P96\\n📍 Arrowhead Stadium — Kansas City\\n🗓 Cuartos de Final\\n⏰ Inicio: 20:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Arrowhead Stadium\, Kansas City
+CATEGORIES:Cuartos de Final
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Gan. P95 vs Gan. P96
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ddd58085-463a-44ba-b3e0-7cc775cc74e0
+DTSTART:20260715T190000Z
+DTEND:20260715T210000Z
+SUMMARY:⚽ Semifinalista A vs Semifinalista B — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Semifinalista A vs Semifinalista B\\n📍 AT&T Stadium — Dallas\\n🗓 Semifinal\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:AT&T Stadium\, Dallas
+CATEGORIES:Semifinal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Semifinalista A vs Semifinalista B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:44e2563c-124a-456c-88ff-5ef17d60b328
+DTSTART:20260716T190000Z
+DTEND:20260716T210000Z
+SUMMARY:⚽ Semifinalista C vs Semifinalista D — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Semifinalista C vs Semifinalista D\\n📍 Mercedes-Benz Stadium — Atlanta\\n🗓 Semifinal\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+CATEGORIES:Semifinal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Semifinalista C vs Semifinalista D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7bb029ff-6b05-4cd9-beac-e1ae9b59bbe6
+DTSTART:20260718T210000Z
+DTEND:20260718T230000Z
+SUMMARY:⚽ 🥉 3er Lugar vs 3er Lugar 🥉 — 16:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ 3er Lugar vs 3er Lugar\\n📍 Hard Rock Stadium — Miami\\n🗓 Tercer Puesto\\n⏰ Inicio: 16:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:Hard Rock Stadium\, Miami
+CATEGORIES:Tercer Puesto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: 3er Lugar vs 3er Lugar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9dc2f23d-229d-4f22-b616-dd13b46239d7
+DTSTART:20260719T190000Z
+DTEND:20260719T210000Z
+SUMMARY:⚽ 🏆 Campeón vs Subcampeón 🏆 — 14:00
+DESCRIPTION:🏆 FIFA World Cup 2026\\n⚽ Campeón vs Subcampeón\\n📍 MetLife Stadium — Nueva York/NJ\\n🗓 ⭐ GRAN FINAL\\n⏰ Inicio: 14:00 (hora local)\\n\\n🎵 Escucha la banda sonora oficial:\\nSpotify → https://bit.ly/mundial2026-spotify\\nYouTube Music → https://bit.ly/mundial2026-ytmusic
+LOCATION:MetLife Stadium\, Nueva York/NJ
+CATEGORIES:⭐ GRAN FINAL
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://bit.ly/mundial2026-spotify
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:⚽ En 30 min: Campeón vs Subcampeón
+END:VALARM
+END:VEVENT
+END:VCALENDAR
